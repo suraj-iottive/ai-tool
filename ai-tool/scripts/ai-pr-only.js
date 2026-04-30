@@ -1,8 +1,6 @@
 //- just check with test dev
 
 
-
-
 // - Checking setup two second try
 const { execSync, execFileSync } = require("child_process");
 const fs = require("fs");
