@@ -1,0 +1,7 @@
+#!/bin/sh
+
+# Export path for GUI Git clients (macOS)
+export PATH="/usr/local/bin:/opt/homebrew/bin:$PATH"
+
+# Run the AI PR tool after every commit
+node ai-tool/scripts/ai-pr-only.js
